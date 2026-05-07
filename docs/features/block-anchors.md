@@ -25,21 +25,18 @@ After repeating the experiment, results became clear. ^experiment-result
 
 Place the anchor at the end of the item text. Foam anchors the entire item, including any sub-items:
 
-```markdown
 - Mix dry ingredients thoroughly ^dry-step
   - 2 cups flour
   - 1 tsp salt
 - Add wet ingredients ^wet-step
-```
+
 
 To anchor an entire list, place `^id` on its own line immediately after the last item (no blank line):
 
-```markdown
 - First item
 - Second item
 - Third item
 ^shopping-list
-```
 
 ### Heading
 
@@ -147,3 +144,9 @@ If you accidentally use the same `^id` twice in one file, Foam flags the duplica
 [wikilinks]: wikilinks.md "Wikilinks"
 [footnotes]: footnotes.md "Footnotes"
 [embeds]: embeds.md "Note Embeds"
+
+## Trying this out
+
+![[block-anchors#List item]]
+
+[block-anchors#List item]: <#List item> "Block Anchors"
